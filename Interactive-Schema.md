@@ -1,4 +1,4 @@
-# 10.1. System Context (C4-Level 1)
+# 1. System Context (C4-Level 1)
 ```mermaid
 graph TB
   %% Entities
@@ -34,7 +34,7 @@ graph TB
   moodle -- Exports/API --> erasmus
 
 ```
-# 10.2. Deployment View (Self-Hosted, Single Node + External Services)
+# 2. Deployment View (Self-Hosted, Single Node + External Services)
 
 ```mermaid
 flowchart TB
